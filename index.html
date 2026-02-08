@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Наша История</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Vollkorn:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+  <div class="app">
+    <header class="top">
+      <h1 class="brand">Наша История</h1>
+      <div class="progress-wrap">
+        <div class="step-ind">Шаг <span id="step-num">1</span> из 6</div>
+        <div id="progress-hearts" class="progress-hearts" aria-hidden="true"></div>
+        <div class="progress"><div id="progress-bar" class="progress-bar-fill"></div></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Intro -->
+      <section class="view" data-index="0">
+        <h2 class="intro-title">Прогулка по воспоминаниям</h2>
+        <p class="intro-sub">Небольшая интерактивная история — нажми, чтобы начать.</p>
+        <button id="start-btn" class="primary">Начать путешествие →</button>
+      </section>
+
+      <!-- Slides 1..5 (steps 1..5) -->
+      <section class="view" data-index="1">
+        <div class="card">
+          <div class="meta">1 / 5</div>
+          <h3 class="title">Помнишь нашу первую встречу?</h3>
+          <p class="text">Мы встретились у Маруси, вы с ней сидели у нее, а мы пришли залиться. И в тот миг, когда я тебя увидел, сердце ёкнуло, я сразу понял, что я люблю тебя. Ты была словно ангел, завороживший меня. Я не мог отвести взгляд и всё думал только о тебе.</p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <section class="view" data-index="2">
+        <div class="card">
+          <div class="meta">2 / 5</div>
+          <h3 class="title">Помнишь наш первый поход в кино?</h3>
+          <p class="text">Помнишь, как мы с тобой переписывались, и ты сказала: "Блин, с кем можно пойти на лёд?" Я предложил пойти вместе. Когда мы зашли в зал и сели на места, мы были, как совсем незнакомые люди. А потом, уже через какое-то время, лежали друг на друге, и у нас потом так болели спины, потому что мы боялись пошевелиться. В тот день я был самым счастливым человеком на свете</p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <section class="view" data-index="3">
+        <div class="card">
+          <div class="meta">3 / 5</div>
+          <h3 class="title">Момент моего признания</h3>
+          <p class="text">Ты помнишь тот момент, когда я тебе признался в своих чувствах? Мы сидели тогда на лестнице, потому что замерзли, смотрели Тикток, и в какой-то момент стали обниматься. Погас свет, мы сидим в тишине, проходит время, и я говорю тебе на ухо «Давай встречаться». Я тогда шёл домой вприпрыжку и был так рад, что ты ответила «Давай».</p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <section class="view" data-index="4">
+        <div class="card">
+          <div class="meta">4 / 5</div>
+          <h3 class="title">Что я ценю в тебе</h3>
+          <p class="text">Я ценю в тебе всё! Твою поддержку и помощь в трудные моменты, искренний интерес к моим увлечениям и попытки понять, что я хочу донести. Я восхищаюсь твоей уверенностью и тем, как ты идёшь к своим целям. Ценю, как искренне ты говоришь о любви, и твоё волнение о моём состоянии. Я ценю в тебе каждую черту, просто места не хватит, чтобы всё перечислить ❤️</p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <section class="view" data-index="5">
+        <div class="card">
+          <div class="meta">5 / 5</div>
+          <h3 class="title">Ты - особенная</h3>
+          <p class="text">Ты - особенная. Но не потому, что ты просто «не такая, как все». Нет. В тебе живёт какая-то своя, тихая и настоящая, уникальность. Она не кричит о себе, а светится в мелочах. Ты запоминаешь, что я люблю. Рядом с тобой у меня чувство спокойствия и безопастности. Твоя уверенность во мне и вера в меня - это самые сильные слова поддержки, после которых я начинаю верить, что всего достигну. С тобой можно быть самим собой, быть ребенком и обсуждать темы которые меня волнуют. Ты - моя принцесса! </p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <!-- Final question (after 6 steps) -->
+      <section class="view final" data-index="6">
+        <div class="card center">
+          <h2 class="final-ask">Будешь моей валентинкой? ❤️</h2>
+          <div class="final-actions">
+            <button id="yes-btn" class="yes">ДА</button>
+            <button id="no-btn" class="no">НЕТ</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- animation layer for hearts (DOM lightweight fallback) -->
+    <div id="particle-layer" aria-hidden="true"></div>
+
+    <!-- big centered SVG heart created dynamically -->
+    <div id="big-heart" class="big-heart" aria-hidden="true"></div>
+
+    <!-- Canvas for performant iOS-friendly particle effects -->
+    <canvas id="fx-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
